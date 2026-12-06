@@ -4,7 +4,7 @@
 
 **AI Engineer · Retrieval & RAG · Speech AI · Applied ML**
 
-https://www.linkedin.com/in/nguy%E1%BB%85n-vi-264640350/) · [Email](mailto:anvi23052006@gmail.com)
+[linkedin](https://www.linkedin.com/in/nguy%E1%BB%85n-vi-264640350/) · [Email](mailto:anvi23052006@gmail.com)
 
 </div>
 
