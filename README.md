@@ -4,7 +4,7 @@
 
 **AI Engineer · Retrieval & RAG · Speech AI · Applied ML**
 
-[Portfolio](https://nguyen-vo-an-vi-portfolio.vercel.app) · [CV](https://nguyen-vo-an-vi-portfolio.vercel.app/public/Nguyen_Vo_An_Vi_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-vi-264640350/) · [Email](mailto:anvi23052006@gmail.com)
+https://www.linkedin.com/in/nguy%E1%BB%85n-vi-264640350/) · [Email](mailto:anvi23052006@gmail.com)
 
 </div>
 
