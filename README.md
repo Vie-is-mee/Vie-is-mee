@@ -54,7 +54,7 @@
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| **[UIT-ChatBot](https://github.com/Vie-is-mee/UIT-ChatBot)** | Vietnamese RAG · Gemini · FAISS · FastAPI | [Demo](https://uit-chat-bot-ilcj.vercel.app/) |
+| **[UIT-ChatBot](https://github.com/Vie-is-mee/UIT-ChatBot)** | Cited Vietnamese RAG · hybrid retrieval + reranker · NLI verifier · model failover · FastAPI | [Demo](https://uit-chat-bot-ilcj.vercel.app/) |
 | **[OneVoice-Lab](https://github.com/Vie-is-mee/OneVoice-Lab)** | Vietnamese–English ASR → MT → verification → TTS | [Setup & model access](https://github.com/Vie-is-mee/OneVoice-Lab#readme) |
 | **[AIC 2026](https://github.com/trietnguyeminh/AIC_saving)** | Multimodal video retrieval · AutoShot · BEiT-3 · Team 4TIU | [Team source](https://github.com/trietnguyeminh/AIC_saving) |
 
