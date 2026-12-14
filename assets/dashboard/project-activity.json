@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T07:35:05+00:00",
-  "first_week": "2026-09-21",
+  "updated_at": "2026-12-14T07:58:58+00:00",
+  "first_week": "2026-09-28",
   "scope": "default branch, all contributors, committer timestamp",
   "projects": [
     {
@@ -15,9 +15,9 @@
         0,
         0,
         0,
-        0,
         5,
-        3
+        3,
+        0
       ]
     },
     {
@@ -28,7 +28,6 @@
       "repository": "SolarOpt",
       "weeks": [
         0,
-        0,
         41,
         17,
         0,
@@ -38,6 +37,7 @@
         0,
         0,
         10,
+        0,
         0
       ]
     }
