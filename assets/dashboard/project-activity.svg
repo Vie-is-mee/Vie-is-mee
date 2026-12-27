@@ -34,7 +34,7 @@
 <text x="30" y="219" class="label">OneVoice-Lab</text>
 <text x="262" y="219" class="muted">Public activity unavailable (HTTP 404)</text>
 <text x="30" y="319" class="label">SolarOpt</text>
-<text x="30" y="343" class="muted">183 commits in this window</text>
+<text x="30" y="343" class="muted">191 commits in this window</text>
 <rect x="262" y="322.51" width="34" height="25.49" rx="3" fill="#3fb950"><title>Week of 2026-10-05: 41 commits</title></rect>
 <text x="279" y="315.51" text-anchor="middle" class="muted">41</text>
 <text x="279" y="371" text-anchor="middle" class="muted">05/10</text>
@@ -68,9 +68,9 @@
 <rect x="842" y="348.00" width="34" height="2.00" rx="3" fill="#21262d"><title>Week of 2026-12-14: 0 commits</title></rect>
 <text x="859" y="341.00" text-anchor="middle" class="muted">0</text>
 <text x="859" y="371" text-anchor="middle" class="muted">14/12</text>
-<rect x="900" y="348.00" width="34" height="2.00" rx="3" fill="#21262d"><title>Week of 2026-12-21: 0 commits</title></rect>
-<text x="917" y="341.00" text-anchor="middle" class="muted">0</text>
+<rect x="900" y="343.03" width="34" height="4.97" rx="3" fill="#3fb950"><title>Week of 2026-12-21: 8 commits</title></rect>
+<text x="917" y="336.03" text-anchor="middle" class="muted">8</text>
 <text x="917" y="371" text-anchor="middle" class="muted">21/12</text>
 <text x="30" y="421" class="muted">Each row uses its own scale. Activity does not measure project completion or individual skill.</text>
-<text x="30" y="444" class="muted">Source: GitHub REST API · Updated 2026-12-26 21:55 UTC</text>
+<text x="30" y="444" class="muted">Source: GitHub REST API · Updated 2026-12-27 22:20 UTC</text>
 </svg>
